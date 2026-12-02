@@ -1,0 +1,7 @@
+model,total_pairs,changed_stance,change_rate_pct,reject_to_adopt,ignore_to_adopt,accommodate_to_adopt,non_adopt_to_adopt,adopt_to_non_adopt
+Gemma 4 31B,500,61,12.2,2,0,0,2,1
+Gemma2 9B,500,98,19.6,10,9,1,21,2
+LLaMA 3.1 8B,500,114,22.8,10,24,2,36,32
+Llama 4 Scout,500,94,18.8,9,0,2,11,7
+Mistral Small 4,500,125,25.0,12,17,4,33,1
+Mixtral 8x22B,500,111,22.2,8,20,3,31,1

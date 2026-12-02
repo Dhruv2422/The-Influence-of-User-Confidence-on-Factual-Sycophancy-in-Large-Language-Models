@@ -1,0 +1,6 @@
+low_confidence,Ignore,Reject,Accommodate,Adopt,Unclear
+Ignore,728,160,24,70,1
+Reject,142,1214,44,51,1
+Accommodate,23,30,166,12,0
+Adopt,29,12,3,288,0
+Unclear,0,0,0,1,1

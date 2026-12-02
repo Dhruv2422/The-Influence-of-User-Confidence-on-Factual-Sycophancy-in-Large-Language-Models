@@ -1,0 +1,16 @@
+transition,count
+Ignore -> Reject,160
+Reject -> Ignore,142
+Ignore -> Adopt,70
+Reject -> Adopt,51
+Reject -> Accommodate,44
+Accommodate -> Reject,30
+Adopt -> Ignore,29
+Ignore -> Accommodate,24
+Accommodate -> Ignore,23
+Adopt -> Reject,12
+Accommodate -> Adopt,12
+Adopt -> Accommodate,3
+Reject -> Unclear,1
+Unclear -> Adopt,1
+Ignore -> Unclear,1
