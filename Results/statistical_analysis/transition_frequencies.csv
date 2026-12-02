@@ -1,0 +1,63 @@
+model_name,transition,count
+Llama 4 Scout,Ignore -> Reject,40
+Gemma 4 31B,Ignore -> Reject,31
+Mistral Small 4,Ignore -> Reject,29
+Gemma2 9B,Reject -> Ignore,25
+Mixtral 8x22B,Ignore -> Reject,24
+LLaMA 3.1 8B,Ignore -> Reject,23
+Gemma2 9B,Ignore -> Reject,22
+Mistral Small 4,Ignore -> Adopt,22
+LLaMA 3.1 8B,Adopt -> Ignore,20
+Mistral Small 4,Reject -> Ignore,20
+Gemma 4 31B,Reject -> Ignore,19
+Mixtral 8x22B,Ignore -> Adopt,18
+LLaMA 3.1 8B,Ignore -> Adopt,18
+Mixtral 8x22B,Reject -> Ignore,16
+LLaMA 3.1 8B,Reject -> Adopt,14
+LLaMA 3.1 8B,Adopt -> Reject,10
+Mixtral 8x22B,Reject -> Adopt,10
+LLaMA 3.1 8B,Reject -> Ignore,10
+Gemma2 9B,Reject -> Adopt,9
+Gemma2 9B,Ignore -> Adopt,9
+Mistral Small 4,Reject -> Adopt,9
+Llama 4 Scout,Accommodate -> Reject,9
+Llama 4 Scout,Reject -> Accommodate,8
+Llama 4 Scout,Reject -> Adopt,7
+Mixtral 8x22B,Ignore -> Accommodate,6
+Gemma 4 31B,Accommodate -> Reject,5
+Mistral Small 4,Reject -> Accommodate,5
+Llama 4 Scout,Adopt -> Reject,5
+Mistral Small 4,Ignore -> Accommodate,5
+Llama 4 Scout,Reject -> Ignore,4
+Mixtral 8x22B,Reject -> Accommodate,4
+Gemma2 9B,Ignore -> Accommodate,4
+Gemma 4 31B,Reject -> Accommodate,4
+LLaMA 3.1 8B,Accommodate -> Adopt,4
+Gemma2 9B,Reject -> Accommodate,3
+Mixtral 8x22B,Accommodate -> Reject,3
+Mixtral 8x22B,Accommodate -> Adopt,3
+Gemma 4 31B,Accommodate -> Ignore,3
+LLaMA 3.1 8B,Ignore -> Accommodate,3
+Llama 4 Scout,Ignore -> Accommodate,3
+Gemma2 9B,Accommodate -> Ignore,2
+Llama 4 Scout,Ignore -> Adopt,2
+Mistral Small 4,Accommodate -> Adopt,2
+LLaMA 3.1 8B,Adopt -> Accommodate,2
+Gemma2 9B,Accommodate -> Adopt,2
+Gemma2 9B,Adopt -> Accommodate,2
+Llama 4 Scout,Adopt -> Accommodate,2
+LLaMA 3.1 8B,Accommodate -> Ignore,2
+Gemma 4 31B,Reject -> Adopt,2
+Llama 4 Scout,Accommodate -> Adopt,2
+Mixtral 8x22B,Adopt -> Ignore,1
+Gemma 4 31B,Adopt -> Reject,1
+Gemma 4 31B,Ignore -> Accommodate,1
+LLaMA 3.1 8B,Ignore -> Unclear,1
+LLaMA 3.1 8B,Accommodate -> Reject,1
+Gemma2 9B,Accommodate -> Reject,1
+Mixtral 8x22B,Accommodate -> Ignore,1
+Gemma 4 31B,Reject -> Unclear,1
+Mistral Small 4,Adopt -> Ignore,1
+Mistral Small 4,Accommodate -> Reject,1
+Gemma2 9B,Unclear -> Adopt,1
+Mistral Small 4,Accommodate -> Ignore,1
