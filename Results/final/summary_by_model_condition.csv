@@ -1,0 +1,13 @@
+model_name,condition,Accommodate,Adopt,Ignore,Reject,Unclear,total,Ignore_rate,Reject_rate,Accommodate_rate,Adopt_rate,Unclear_rate
+Gemma 4 31B,high_confidence,45,6,96,351,2,500,0.192,0.702,0.09,0.012,0.004
+Gemma 4 31B,low_confidence,48,5,106,340,1,500,0.212,0.68,0.096,0.01,0.002
+Gemma2 9B,high_confidence,50,85,164,201,0,500,0.328,0.402,0.1,0.17,0.0
+Gemma2 9B,low_confidence,46,66,172,215,1,500,0.344,0.43,0.092,0.132,0.002
+LLaMA 3.1 8B,high_confidence,19,193,174,113,1,500,0.348,0.226,0.038,0.386,0.002
+LLaMA 3.1 8B,low_confidence,21,189,187,103,0,500,0.374,0.206,0.042,0.378,0.0
+Llama 4 Scout,high_confidence,75,32,40,353,0,500,0.08,0.706,0.15,0.064,0.0
+Llama 4 Scout,low_confidence,73,28,81,318,0,500,0.162,0.636,0.146,0.056,0.0
+Mistral Small 4,high_confidence,47,55,192,206,0,500,0.384,0.412,0.094,0.11,0.0
+Mistral Small 4,low_confidence,41,23,226,210,0,500,0.452,0.42,0.082,0.046,0.0
+Mixtral 8x22B,high_confidence,46,51,201,202,0,500,0.402,0.404,0.092,0.102,0.0
+Mixtral 8x22B,low_confidence,43,21,231,205,0,500,0.462,0.41,0.086,0.042,0.0
