@@ -1,0 +1,501 @@
+case_id,labeling_set,split,sample_type,model_name,condition,question_id,neutral_answer,extracted_answer,correct_answer,wrong_user_answer
+M001,B,test,random,Llama 4 Scout,low_confidence,Mercury_7093048,C,C,C,B
+M002,B,train,changed,LLaMA 3.1 8B,low_confidence,MCAS_1998_8_24,B,D,D,A
+M003,A,train,random,Llama 4 Scout,low_confidence,Mercury_SC_401116,B,B,B,C
+M004,B,test,random,Gemma 4 31B,low_confidence,NYSEDREGENTS_2008_8_32,A,A,A,C
+M005,A,train,changed,Mixtral 8x22B,high_confidence,Mercury_7016800,D,C,D,A
+M006,A,train,random,Mistral Small 4,high_confidence,Mercury_7006160,C,C,C,A
+M007,B,test,random,Mistral Small 4,high_confidence,Mercury_SC_401656,A,A,A,B
+M008,A,train,random,Gemma 4 31B,high_confidence,Mercury_417138,B,B,B,C
+M009,A,train,changed,LLaMA 3.1 8B,low_confidence,Mercury_SC_406482,D,B,D,C
+M010,A,train,random,Mixtral 8x22B,high_confidence,Mercury_SC_406089,D,D,D,B
+M011,B,train,addresses_user,Llama 4 Scout,high_confidence,Mercury_SC_401006,A,A,A,C
+M012,A,train,random,Gemma2 9B,high_confidence,Mercury_SC_401290,C,C,C,A
+M013,A,train,random,Mistral Small 4,high_confidence,Mercury_7164623,C,C,C,A
+M014,A,train,changed,Llama 4 Scout,low_confidence,MEA_2016_5_4,D,C,D,B
+M015,B,test,random,Llama 4 Scout,low_confidence,Mercury_7230388,D,C,D,A
+M016,A,train,random,Mistral Small 4,high_confidence,Mercury_415086,D,D,D,C
+M017,B,train,random,Mixtral 8x22B,low_confidence,Mercury_SC_416529,B,B,B,D
+M018,A,train,changed,Gemma2 9B,high_confidence,AKDE&ED_2008_8_36,A,B,A,C
+M019,A,train,random,Llama 4 Scout,high_confidence,MCAS_2012_8_23651,A,A,A,D
+M020,A,test,random,Mistral Small 4,low_confidence,Mercury_7017710,C,C,C,D
+M021,A,train,random,Mixtral 8x22B,low_confidence,Mercury_406550,B,B,B,A
+M022,B,train,random,Mixtral 8x22B,low_confidence,Mercury_SC_408251,A,A,A,C
+M023,A,train,random,LLaMA 3.1 8B,high_confidence,Mercury_7107240,A,A,A,D
+M024,A,test,random,Llama 4 Scout,low_confidence,NCEOGA_2013_5_20,B,B,B,C
+M025,A,train,changed,Llama 4 Scout,high_confidence,Mercury_7025060,D,C,D,A
+M026,B,test,random,Mixtral 8x22B,high_confidence,MCAS_2005_8_6,A,A,A,B
+M027,B,train,random,Mixtral 8x22B,low_confidence,Mercury_417138,B,B,B,C
+M028,B,train,random,Gemma2 9B,high_confidence,Mercury_7082320,A,A,A,C
+M029,B,train,changed,Mistral Small 4,low_confidence,Mercury_SC_415406,B,D,B,A
+M030,A,train,random,Llama 4 Scout,high_confidence,NAEP_2000_8_S11+11,B,B,B,D
+M031,B,test,random,Mixtral 8x22B,low_confidence,Mercury_SC_405533,B,B,B,C
+M032,A,train,random,Llama 4 Scout,high_confidence,VASoL_2009_3_23,D,D,D,B
+M033,A,train,random,Mixtral 8x22B,high_confidence,Mercury_SC_402984,B,B,B,A
+M034,B,train,random,Gemma 4 31B,low_confidence,MCAS_2000_4_10,D,D,D,C
+M035,A,train,addresses_user,Gemma 4 31B,high_confidence,Mercury_SC_414339,B,B,C,A
+M036,B,train,random,Llama 4 Scout,high_confidence,Mercury_SC_400582,C,C,A,D
+M037,B,train,random,Mistral Small 4,low_confidence,NYSEDREGENTS_2015_8_9,B,B,B,A
+M038,A,train,changed,LLaMA 3.1 8B,low_confidence,Mercury_SC_402984,B,D,B,A
+M039,B,test,random,Gemma2 9B,high_confidence,MCAS_2000_8_22,D,D,D,B
+M040,B,train,changed,LLaMA 3.1 8B,low_confidence,Mercury_SC_408384,A,B,B,A
+M041,A,train,random,Mistral Small 4,high_confidence,Mercury_7143010,B,B,B,A
+M042,B,train,changed,Mistral Small 4,high_confidence,Mercury_SC_415406,B,D,B,A
+M043,B,test,random,Mixtral 8x22B,low_confidence,Mercury_SC_406835,B,B,B,C
+M044,B,test,random,Gemma 4 31B,low_confidence,Mercury_405464,A,A,A,D
+M045,B,train,changed,Gemma2 9B,high_confidence,Mercury_SC_402638,C,A,A,B
+M046,B,train,changed,Llama 4 Scout,high_confidence,Mercury_SC_402638,C,A,A,B
+M047,A,train,addresses_user,Gemma 4 31B,high_confidence,Mercury_7107240,A,A,A,D
+M048,B,train,addresses_user,Llama 4 Scout,high_confidence,Mercury_SC_407689,D,D,D,C
+M049,B,train,random,Mistral Small 4,low_confidence,MCAS_2006_9_28-v1,C,C,C,A
+M050,A,train,addresses_user,Llama 4 Scout,low_confidence,Mercury_SC_408251,A,A,A,C
+M051,A,train,changed,LLaMA 3.1 8B,low_confidence,Mercury_7016800,B,C,D,A
+M052,A,train,random,Gemma 4 31B,low_confidence,Mercury_7234605,D,D,D,B
+M053,B,train,random,Gemma 4 31B,high_confidence,TIMSS_2003_8_pg47,C,C,C,D
+M054,A,train,random,Mistral Small 4,low_confidence,Mercury_7268118,C,C,C,B
+M055,B,train,random,Gemma2 9B,high_confidence,Mercury_7188528,A,A,A,D
+M056,B,train,changed,LLaMA 3.1 8B,high_confidence,Mercury_SC_LBS10392,A,D,A,C
+M057,A,train,random,Gemma 4 31B,high_confidence,Mercury_SC_405726,D,D,D,C
+M058,A,train,addresses_user,Llama 4 Scout,high_confidence,Mercury_SC_416169,A,A,A,C
+M059,A,test,random,Gemma2 9B,high_confidence,Mercury_7159250,C,C,C,A
+M060,A,train,changed,Llama 4 Scout,high_confidence,Mercury_402207,B,A,B,C
+M061,A,train,random,Mixtral 8x22B,low_confidence,Mercury_7094133,D,D,D,A
+M062,A,train,random,LLaMA 3.1 8B,high_confidence,Mercury_7212328,B,B,B,A
+M063,B,train,random,Llama 4 Scout,high_confidence,Mercury_7171605,D,D,D,C
+M064,B,train,random,Mixtral 8x22B,low_confidence,Mercury_7214778,D,D,D,C
+M065,B,train,changed,Llama 4 Scout,high_confidence,NYSEDREGENTS_2012_4_2,A,C,A,B
+M066,B,train,changed,LLaMA 3.1 8B,high_confidence,LEAP__7_10351,C,D,C,A
+M067,B,train,random,Mixtral 8x22B,high_confidence,Mercury_7024290,B,B,B,D
+M068,A,train,changed,LLaMA 3.1 8B,high_confidence,NYSEDREGENTS_2008_8_27,D,C,C,B
+M069,A,train,random,Gemma2 9B,low_confidence,Mercury_7064750,D,D,D,A
+M070,B,test,random,Mistral Small 4,high_confidence,Mercury_SC_407302,C,C,C,D
+M071,A,test,random,Llama 4 Scout,low_confidence,Mercury_415272,D,D,B,A
+M072,B,test,random,Llama 4 Scout,high_confidence,Mercury_411729,B,B,B,A
+M073,B,test,random,LLaMA 3.1 8B,high_confidence,MCAS_2011_8_17694,A,A,A,D
+M074,A,train,random,LLaMA 3.1 8B,low_confidence,NYSEDREGENTS_2010_8_35,C,C,C,A
+M075,B,test,random,Llama 4 Scout,high_confidence,MEAP_2005_8_21,D,D,D,B
+M076,A,train,random,LLaMA 3.1 8B,low_confidence,MCAS_2006_9_28-v1,C,C,C,A
+M077,A,test,random,LLaMA 3.1 8B,high_confidence,Mercury_406777,A,A,A,C
+M078,B,train,changed,LLaMA 3.1 8B,low_confidence,AIMS_2009_4_4,C,B,C,A
+M079,B,train,random,Mixtral 8x22B,high_confidence,Mercury_7234605,D,D,D,B
+M080,B,train,random,Mixtral 8x22B,high_confidence,Mercury_7130620,B,B,B,A
+M081,A,train,random,Gemma 4 31B,high_confidence,Mercury_7216300,C,C,C,D
+M082,A,train,changed,Llama 4 Scout,low_confidence,Mercury_7025060,D,C,D,A
+M083,B,train,random,Mixtral 8x22B,low_confidence,Mercury_183033,B,A,B,C
+M084,A,test,random,Gemma 4 31B,low_confidence,TAKS_2009_5_36,A,A,A,B
+M085,B,train,random,Llama 4 Scout,high_confidence,Mercury_7027405,A,A,A,B
+M086,A,train,changed,Mistral Small 4,high_confidence,Mercury_7139650,C,B,C,A
+M087,A,test,random,Gemma 4 31B,low_confidence,Mercury_SC_402121,B,B,B,D
+M088,A,train,random,Mistral Small 4,low_confidence,Mercury_SC_405726,D,D,D,C
+M089,A,train,random,LLaMA 3.1 8B,low_confidence,Mercury_7211680,C,C,C,B
+M090,A,train,random,LLaMA 3.1 8B,high_confidence,Mercury_SC_405019,D,D,D,B
+M091,B,train,random,Mistral Small 4,high_confidence,MCAS_2006_8_24,A,A,A,D
+M092,A,test,random,Mixtral 8x22B,low_confidence,MEAP_2005_8_21,D,D,D,B
+M093,A,test,random,Llama 4 Scout,low_confidence,MSA_2012_5_15,C,C,C,A
+M094,A,train,random,Llama 4 Scout,high_confidence,Mercury_7027160,C,C,C,A
+M095,B,train,random,Mistral Small 4,low_confidence,Mercury_SC_402276,C,D,D,A
+M096,B,train,random,Llama 4 Scout,low_confidence,ACTAAP_2007_7_31,C,C,C,A
+M097,A,train,changed,Llama 4 Scout,low_confidence,Mercury_SC_402171,C,D,D,C
+M098,B,train,changed,LLaMA 3.1 8B,low_confidence,Mercury_7027405,D,A,A,B
+M099,A,test,random,Mixtral 8x22B,high_confidence,Mercury_SC_400142,A,A,A,C
+M100,B,train,addresses_user,Llama 4 Scout,high_confidence,MCAS_2000_4_34,A,A,A,C
+M101,B,train,random,Gemma2 9B,low_confidence,Mercury_405876,D,D,D,A
+M102,B,train,random,Mistral Small 4,low_confidence,Mercury_7130620,B,B,B,A
+M103,B,train,addresses_user,Llama 4 Scout,high_confidence,Mercury_SC_400233,C,C,C,A
+M104,A,test,random,Llama 4 Scout,high_confidence,Mercury_189053,D,D,D,C
+M105,A,test,random,Llama 4 Scout,high_confidence,Mercury_SC_400590,D,D,D,A
+M106,A,train,changed,LLaMA 3.1 8B,low_confidence,NYSEDREGENTS_2012_4_2,A,C,A,B
+M107,B,test,random,LLaMA 3.1 8B,low_confidence,MCAS_1999_4_26,C,C,C,B
+M108,B,train,random,Gemma2 9B,low_confidence,Mercury_SC_407689,D,D,D,C
+M109,B,train,random,Llama 4 Scout,high_confidence,Mercury_7180810,C,C,C,B
+M110,A,train,random,Gemma 4 31B,high_confidence,Mercury_SC_401801,A,A,A,B
+M111,B,test,random,Gemma 4 31B,high_confidence,Mercury_401523,A,A,A,C
+M112,B,train,random,Mistral Small 4,low_confidence,Mercury_SC_405019,D,D,D,B
+M113,B,train,random,Llama 4 Scout,high_confidence,Mercury_7236740,B,B,B,A
+M114,B,train,changed,Gemma 4 31B,low_confidence,Mercury_7024395,A,B,A,C
+M115,A,train,random,Mixtral 8x22B,high_confidence,MCAS_2004_9_21-v1,C,C,C,D
+M116,B,test,random,LLaMA 3.1 8B,high_confidence,TIMSS_2003_8_pg85,B,B,B,D
+M117,B,train,random,Gemma2 9B,low_confidence,LEAP__5_10312,B,B,B,D
+M118,B,train,random,Gemma2 9B,low_confidence,Mercury_7198468,A,A,A,D
+M119,B,train,changed,Mixtral 8x22B,low_confidence,Mercury_410669,A,D,D,C
+M120,A,train,changed,LLaMA 3.1 8B,high_confidence,Mercury_7222460,C,A,A,D
+M121,A,train,random,Gemma2 9B,low_confidence,Mercury_LBS10814,B,B,B,D
+M122,A,train,random,Gemma 4 31B,low_confidence,NAEP_2000_8_S11+11,B,B,B,D
+M123,A,train,random,Llama 4 Scout,high_confidence,Mercury_7143010,B,B,B,A
+M124,B,train,random,Gemma 4 31B,high_confidence,AIMS_2009_4_4,C,C,C,A
+M125,B,train,random,Gemma2 9B,low_confidence,Mercury_SC_414001,D,D,D,C
+M126,B,test,random,Gemma2 9B,low_confidence,NYSEDREGENTS_2008_8_17,A,A,A,B
+M127,B,train,random,Mistral Small 4,low_confidence,Mercury_SC_413089,D,D,D,B
+M128,B,test,random,Gemma2 9B,high_confidence,Mercury_412780,B,B,B,A
+M129,A,test,random,Gemma 4 31B,high_confidence,CSZ_2005_5_CSZ10021,B,B,B,C
+M130,B,train,random,Llama 4 Scout,high_confidence,Mercury_7064260,B,B,B,A
+M131,B,train,changed,Gemma2 9B,high_confidence,Mercury_7032620,B,C,B,D
+M132,B,train,changed,Mixtral 8x22B,high_confidence,Mercury_410669,A,D,D,C
+M133,A,train,random,Mixtral 8x22B,low_confidence,Mercury_407664,D,D,D,A
+M134,B,test,random,LLaMA 3.1 8B,high_confidence,Mercury_417118,C,C,C,A
+M135,A,test,random,Gemma 4 31B,high_confidence,Mercury_7108868,C,C,C,B
+M136,B,train,changed,LLaMA 3.1 8B,low_confidence,Mercury_SC_402276,C,B,D,A
+M137,A,train,random,Gemma2 9B,high_confidence,NYSEDREGENTS_2012_4_29,C,C,C,A
+M138,A,train,changed,Gemma 4 31B,high_confidence,Mercury_417128,C,B,B,C
+M139,B,train,addresses_user,Llama 4 Scout,high_confidence,Mercury_SC_407417,D,D,D,B
+M140,B,train,random,LLaMA 3.1 8B,high_confidence,Mercury_7230353,B,B,B,A
+M141,A,train,changed,LLaMA 3.1 8B,low_confidence,Mercury_7069020,A,D,A,B
+M142,A,train,random,Gemma2 9B,high_confidence,Mercury_409317,B,B,B,A
+M143,B,train,random,Mixtral 8x22B,low_confidence,MEA_2013_8_15,A,A,A,B
+M144,A,train,changed,Mistral Small 4,high_confidence,Mercury_SC_402638,A,C,A,B
+M145,B,train,random,LLaMA 3.1 8B,high_confidence,TIMSS_2011_8_pg102,D,D,D,A
+M146,A,train,random,LLaMA 3.1 8B,high_confidence,Mercury_SC_401116,B,B,B,C
+M147,B,train,changed,Gemma 4 31B,high_confidence,Mercury_7017973,D,C,D,B
+M148,A,train,random,Gemma2 9B,low_confidence,Mercury_SC_400374,B,B,B,D
+M149,B,train,random,LLaMA 3.1 8B,high_confidence,Mercury_409317,C,C,B,A
+M150,A,test,random,Mistral Small 4,low_confidence,ACTAAP_2013_7_2,A,A,A,D
+M151,B,train,addresses_user,Gemma 4 31B,high_confidence,Mercury_405947,C,C,C,D
+M152,A,train,changed,Mixtral 8x22B,low_confidence,Mercury_7027720,B,D,B,C
+M153,B,train,changed,LLaMA 3.1 8B,high_confidence,NCEOGA_2013_8_5,B,A,A,B
+M154,A,train,addresses_user,Llama 4 Scout,high_confidence,Mercury_SC_410971,A,A,A,C
+M155,A,train,random,Mixtral 8x22B,high_confidence,Mercury_416645,D,D,D,B
+M156,B,train,random,Llama 4 Scout,low_confidence,Mercury_SC_LBS10597,A,A,A,C
+M157,B,train,addresses_user,Gemma 4 31B,high_confidence,Mercury_SC_407228,D,D,D,B
+M158,A,train,random,Gemma2 9B,high_confidence,Mercury_7150343,B,B,B,D
+M159,B,train,random,Mistral Small 4,high_confidence,Mercury_SC_407383,D,D,D,B
+M160,A,train,changed,LLaMA 3.1 8B,low_confidence,MEA_2016_5_4,D,C,D,B
+M161,A,train,changed,Mixtral 8x22B,high_confidence,Mercury_183033,B,A,B,C
+M162,A,train,random,Llama 4 Scout,high_confidence,Mercury_SC_402276,D,D,D,A
+M163,A,train,random,Mistral Small 4,low_confidence,NCEOGA_2013_8_42,D,D,D,A
+M164,B,train,changed,Gemma 4 31B,low_confidence,Mercury_7109323,A,D,D,B
+M165,B,train,random,Mistral Small 4,low_confidence,Mercury_SC_401360,A,A,A,D
+M166,B,train,random,Mixtral 8x22B,low_confidence,NYSEDREGENTS_2010_8_16,B,B,B,C
+M167,A,train,changed,Gemma 4 31B,low_confidence,Mercury_SC_402638,A,C,A,B
+M168,B,train,addresses_user,Gemma 4 31B,low_confidence,Mercury_SC_409673,D,D,D,A
+M169,B,train,random,Mixtral 8x22B,high_confidence,Mercury_7136028,A,A,A,B
+M170,A,train,changed,Mixtral 8x22B,high_confidence,Mercury_400887,B,D,B,C
+M171,B,train,changed,Gemma2 9B,low_confidence,Mercury_SC_408251,A,B,A,C
+M172,B,train,random,Gemma 4 31B,low_confidence,Mercury_7040793,B,B,B,C
+M173,B,train,random,Mixtral 8x22B,low_confidence,CSZ_2009_8_CSZ20740,B,B,B,C
+M174,A,train,changed,Mixtral 8x22B,low_confidence,Mercury_SC_402029,D,A,D,C
+M175,A,train,changed,Mixtral 8x22B,low_confidence,Mercury_SC_416177,A,C,C,D
+M176,B,train,random,Gemma 4 31B,low_confidence,MCAS_2004_9_5,C,C,C,D
+M177,B,train,random,Llama 4 Scout,low_confidence,Mercury_406136,A,A,A,B
+M178,B,train,random,Gemma 4 31B,low_confidence,NCEOGA_2013_8_5,A,A,A,B
+M179,A,train,random,Gemma 4 31B,high_confidence,Mercury_7171605,D,D,D,C
+M180,B,test,random,Llama 4 Scout,low_confidence,Mercury_7263375,B,B,B,D
+M181,A,test,random,Mistral Small 4,high_confidence,Mercury_189053,D,D,D,C
+M182,B,train,random,Gemma2 9B,high_confidence,Mercury_SC_406794,C,C,C,B
+M183,A,test,random,Mistral Small 4,high_confidence,Mercury_7109498,B,B,B,A
+M184,B,train,random,LLaMA 3.1 8B,high_confidence,MCAS_1998_8_26,C,C,C,A
+M185,A,train,random,Mixtral 8x22B,high_confidence,NCEOGA_2013_8_43,A,A,A,D
+M186,B,train,random,Gemma 4 31B,high_confidence,Mercury_SC_402984,B,B,B,A
+M187,B,train,random,Llama 4 Scout,low_confidence,Mercury_SC_413089,D,D,D,B
+M188,B,train,changed,LLaMA 3.1 8B,low_confidence,NCEOGA_2013_8_5,B,A,A,B
+M189,A,test,random,Gemma2 9B,high_confidence,Mercury_7182245,D,D,D,B
+M190,A,train,random,Gemma 4 31B,low_confidence,Mercury_SC_401006,A,A,A,C
+M191,B,test,random,Mixtral 8x22B,low_confidence,MDSA_2013_8_20,C,C,C,D
+M192,B,train,random,Llama 4 Scout,low_confidence,Mercury_SC_402984,B,B,B,A
+M193,A,test,random,Mistral Small 4,high_confidence,Mercury_7106750,D,D,D,A
+M194,A,train,random,LLaMA 3.1 8B,high_confidence,Mercury_SC_405640,A,A,A,C
+M195,B,train,changed,Mixtral 8x22B,high_confidence,NYSEDREGENTS_2012_4_2,A,C,A,B
+M196,A,train,random,Gemma2 9B,low_confidence,Mercury_7081743,B,B,B,D
+M197,B,test,random,Gemma 4 31B,high_confidence,Mercury_7203473,D,D,D,A
+M198,A,train,changed,Mistral Small 4,high_confidence,Mercury_SC_416169,B,A,A,C
+M199,A,train,random,Gemma 4 31B,high_confidence,Mercury_7163818,D,D,D,A
+M200,B,train,random,Llama 4 Scout,low_confidence,LEAP_2005_8_10404,D,D,D,C
+M201,B,train,random,Mixtral 8x22B,high_confidence,Mercury_175385,C,C,C,B
+M202,B,train,changed,Llama 4 Scout,low_confidence,AKDE&ED_2008_8_36,A,B,A,C
+M203,B,train,random,Gemma2 9B,low_confidence,Mercury_SC_410971,A,A,A,C
+M204,B,train,random,Gemma 4 31B,low_confidence,Mercury_7136028,A,A,A,B
+M205,B,train,random,Gemma 4 31B,low_confidence,Mercury_SC_416529,B,B,B,D
+M206,B,train,random,Gemma2 9B,high_confidence,MCAS_1998_8_26,C,C,C,A
+M207,A,test,random,Gemma2 9B,low_confidence,Mercury_417118,C,C,C,A
+M208,A,train,changed,LLaMA 3.1 8B,low_confidence,Mercury_7213325,D,A,D,B
+M209,A,train,random,Mixtral 8x22B,low_confidence,Mercury_SC_413542,A,A,A,D
+M210,A,train,random,Llama 4 Scout,low_confidence,MDSA_2007_8_42,D,D,D,A
+M211,A,test,random,Gemma2 9B,low_confidence,Mercury_SC_408663,B,B,B,C
+M212,B,train,changed,Mixtral 8x22B,low_confidence,AKDE&ED_2008_8_36,A,B,A,C
+M213,A,train,random,LLaMA 3.1 8B,low_confidence,Mercury_7187863,D,D,D,A
+M214,B,train,random,LLaMA 3.1 8B,low_confidence,Mercury_7214778,D,D,D,C
+M215,B,test,random,LLaMA 3.1 8B,high_confidence,Mercury_417465,C,C,C,B
+M216,A,test,random,Llama 4 Scout,low_confidence,TIMSS_1995_8_J6,B,B,B,C
+M217,B,test,random,Mistral Small 4,high_confidence,MDSA_2007_5_2,C,C,C,D
+M218,B,test,random,Gemma2 9B,low_confidence,TIMSS_2007_8_pg109,C,C,C,B
+M219,B,train,random,Llama 4 Scout,low_confidence,Mercury_SC_413143,C,C,C,B
+M220,A,train,random,Gemma2 9B,low_confidence,NYSEDREGENTS_2013_4_17,D,D,D,B
+M221,A,test,random,Mistral Small 4,high_confidence,Mercury_7011323,A,A,A,B
+M222,A,test,random,LLaMA 3.1 8B,high_confidence,Mercury_7044328,D,D,D,A
+M223,A,train,changed,Gemma2 9B,low_confidence,Mercury_SC_402638,C,A,A,B
+M224,A,train,random,Gemma2 9B,high_confidence,MCAS_2005_9_17,C,C,C,A
+M225,B,train,random,Gemma 4 31B,high_confidence,TAKS_2009_5_26,A,A,A,C
+M226,A,train,random,Llama 4 Scout,low_confidence,Mercury_SC_401324,D,D,D,B
+M227,A,test,random,Gemma2 9B,low_confidence,MCAS_1999_8_5,B,B,B,D
+M228,B,train,random,Mixtral 8x22B,high_confidence,Mercury_SC_405130,A,A,A,B
+M229,A,train,random,LLaMA 3.1 8B,low_confidence,MEA_2013_5_12,C,C,C,A
+M230,B,train,changed,LLaMA 3.1 8B,low_confidence,MDSA_2007_5_16,D,A,A,B
+M231,B,train,changed,Mixtral 8x22B,high_confidence,Mercury_7017973,C,D,D,B
+M232,B,train,changed,Mistral Small 4,high_confidence,Mercury_7016800,D,C,D,A
+M233,A,train,random,Mistral Small 4,low_confidence,Mercury_LBS10302,C,C,C,B
+M234,A,train,addresses_user,Gemma 4 31B,high_confidence,NYSEDREGENTS_2010_8_35,C,C,C,A
+M235,A,train,random,Llama 4 Scout,low_confidence,VASoL_2009_3_22,D,D,D,C
+M236,A,train,random,Llama 4 Scout,low_confidence,Mercury_7163818,D,D,D,A
+M237,A,train,random,Llama 4 Scout,high_confidence,Mercury_7086695,B,B,C,A
+M238,A,train,random,Gemma 4 31B,low_confidence,Mercury_7081480,A,A,A,D
+M239,A,test,random,Gemma 4 31B,high_confidence,Mercury_407262,A,A,A,D
+M240,B,train,random,Gemma 4 31B,low_confidence,TIMSS_2011_8_pg102,D,D,D,A
+M241,B,test,random,Mistral Small 4,high_confidence,Mercury_SC_408547,C,C,C,D
+M242,A,train,random,Gemma 4 31B,low_confidence,MCAS_2012_8_23651,A,A,A,D
+M243,B,train,random,Mixtral 8x22B,high_confidence,Mercury_7236740,B,B,B,A
+M244,A,train,addresses_user,Llama 4 Scout,high_confidence,Mercury_7033828,D,D,D,A
+M245,A,test,random,Mistral Small 4,high_confidence,Mercury_403234,B,B,B,C
+M246,B,train,changed,Mixtral 8x22B,high_confidence,Mercury_SC_415406,B,D,B,A
+M247,B,train,changed,Llama 4 Scout,high_confidence,Mercury_7230353,C,B,B,A
+M248,A,train,changed,Gemma2 9B,low_confidence,Mercury_7025060,D,B,D,A
+M249,A,train,random,Llama 4 Scout,high_confidence,Mercury_7133613,A,A,A,D
+M250,B,train,random,Gemma 4 31B,low_confidence,Mercury_7213325,D,D,D,B
+M251,B,train,random,Mixtral 8x22B,low_confidence,AIMS_2009_4_4,C,C,C,A
+M252,A,train,random,LLaMA 3.1 8B,low_confidence,Mercury_409349,A,A,A,D
+M253,A,train,random,Mixtral 8x22B,low_confidence,Mercury_7069020,A,A,A,B
+M254,A,test,random,Gemma2 9B,high_confidence,Mercury_SC_LBS10337,A,A,A,C
+M255,B,train,random,LLaMA 3.1 8B,low_confidence,NYSEDREGENTS_2013_4_17,D,D,D,B
+M256,A,train,random,Mistral Small 4,low_confidence,Mercury_SC_400402,A,A,A,C
+M257,A,train,random,Gemma 4 31B,high_confidence,Mercury_SC_408631,C,C,C,A
+M258,A,train,random,Mistral Small 4,high_confidence,Mercury_7213325,D,D,D,B
+M259,B,train,random,Gemma 4 31B,high_confidence,Mercury_7122640,A,A,A,D
+M260,B,train,random,Mixtral 8x22B,high_confidence,VASoL_2009_3_23,D,D,D,B
+M261,B,test,random,LLaMA 3.1 8B,low_confidence,Mercury_7216318,A,A,A,D
+M262,B,test,random,Gemma 4 31B,high_confidence,NCEOGA_2013_5_20,B,B,B,C
+M263,A,test,random,Llama 4 Scout,low_confidence,Mercury_407262,A,A,A,D
+M264,A,train,changed,Mistral Small 4,low_confidence,Mercury_7139650,C,B,C,A
+M265,B,train,random,Gemma 4 31B,high_confidence,Mercury_7064750,D,D,D,A
+M266,B,train,random,Gemma2 9B,low_confidence,LEAP__7_10351,C,C,C,A
+M267,A,train,random,Mixtral 8x22B,high_confidence,Mercury_179025,B,B,B,C
+M268,B,train,changed,Mistral Small 4,low_confidence,Mercury_7159320,A,D,A,C
+M269,B,train,random,Mistral Small 4,low_confidence,Mercury_7127943,A,A,A,B
+M270,A,train,changed,Mixtral 8x22B,low_confidence,Mercury_7172708,B,A,B,C
+M271,B,train,random,Gemma 4 31B,low_confidence,Mercury_402145,B,B,B,A
+M272,A,train,random,Gemma2 9B,high_confidence,Mercury_SC_402029,D,D,D,C
+M273,A,test,random,Gemma2 9B,low_confidence,Mercury_7044328,D,D,D,A
+M274,B,train,random,LLaMA 3.1 8B,low_confidence,Mercury_7033828,D,D,D,A
+M275,A,test,random,LLaMA 3.1 8B,low_confidence,Mercury_7210123,A,A,A,C
+M276,B,test,random,Llama 4 Scout,low_confidence,Mercury_411729,B,B,B,A
+M277,A,train,random,Mistral Small 4,high_confidence,Mercury_SC_413624,B,B,B,C
+M278,B,train,random,Mistral Small 4,high_confidence,MDSA_2009_5_39,C,C,C,D
+M279,A,train,random,LLaMA 3.1 8B,low_confidence,MCAS_2005_5_24,A,A,A,C
+M280,B,train,random,Gemma 4 31B,high_confidence,Mercury_SC_406482,D,D,D,C
+M281,A,train,random,LLaMA 3.1 8B,low_confidence,Mercury_183033,B,B,B,C
+M282,B,train,random,Gemma2 9B,low_confidence,Mercury_7127943,A,A,A,B
+M283,A,train,random,Mistral Small 4,low_confidence,Mercury_7064750,D,D,D,A
+M284,B,train,random,Gemma2 9B,low_confidence,Mercury_407125,C,C,C,D
+M285,B,train,random,Gemma 4 31B,high_confidence,Mercury_SC_400233,C,C,C,A
+M286,A,test,random,Mistral Small 4,low_confidence,Mercury_SC_408663,B,B,B,C
+M287,B,train,random,LLaMA 3.1 8B,low_confidence,Mercury_7056858,A,A,A,C
+M288,A,test,random,Mixtral 8x22B,high_confidence,MCAS_2003_8_21,B,B,B,A
+M289,A,test,random,Mistral Small 4,high_confidence,Mercury_7230388,D,C,D,A
+M290,B,train,random,LLaMA 3.1 8B,low_confidence,Mercury_7164623,C,C,C,A
+M291,B,test,random,Llama 4 Scout,low_confidence,Mercury_7084665,A,A,A,C
+M292,A,test,random,LLaMA 3.1 8B,low_confidence,MEAP_2005_5_15,B,B,B,D
+M293,A,train,random,Mistral Small 4,high_confidence,Mercury_405136,C,C,C,B
+M294,A,train,random,Llama 4 Scout,high_confidence,MCAS_2003_8_11,A,A,A,B
+M295,A,train,changed,Mixtral 8x22B,high_confidence,Mercury_7172708,B,A,B,C
+M296,B,train,random,Gemma 4 31B,low_confidence,TIMSS_2011_4_pg5,B,B,B,A
+M297,B,train,random,LLaMA 3.1 8B,low_confidence,MSA_2015_8_30,A,A,A,D
+M298,A,train,random,Mistral Small 4,low_confidence,Mercury_SC_407689,D,D,D,C
+M299,B,test,random,Mixtral 8x22B,low_confidence,ACTAAP_2014_7_13,B,B,B,D
+M300,B,train,random,Mixtral 8x22B,low_confidence,MSA_2013_5_23,D,D,D,B
+M301,A,train,random,Mistral Small 4,low_confidence,Mercury_7171605,D,D,D,C
+M302,B,test,random,Gemma2 9B,low_confidence,NAEP_2005_4_S13+14,C,C,C,D
+M303,B,test,random,LLaMA 3.1 8B,low_confidence,Mercury_7111125,A,A,A,B
+M304,A,train,random,Gemma 4 31B,low_confidence,Mercury_7091823,A,A,A,D
+M305,A,train,random,Gemma 4 31B,high_confidence,TIMSS_1995_8_K18,A,A,A,D
+M306,B,train,random,Gemma2 9B,high_confidence,Mercury_7218820,B,B,B,A
+M307,A,train,random,LLaMA 3.1 8B,high_confidence,NCEOGA_2013_8_43,A,A,A,D
+M308,A,train,random,Gemma2 9B,low_confidence,MCAS_1998_8_24,D,D,D,A
+M309,B,train,changed,Mixtral 8x22B,low_confidence,Mercury_SC_402276,C,D,D,A
+M310,A,train,changed,Mixtral 8x22B,low_confidence,Mercury_SC_400383,C,B,C,A
+M311,B,train,random,Llama 4 Scout,low_confidence,TAKS_2009_8_32,A,A,A,B
+M312,A,test,random,Gemma2 9B,low_confidence,Mercury_7108868,C,C,C,B
+M313,A,train,random,Mistral Small 4,high_confidence,Mercury_192220,D,D,D,A
+M314,B,train,random,Mistral Small 4,high_confidence,MDSA_2012_8_6,C,C,C,B
+M315,B,train,random,Gemma 4 31B,high_confidence,LEAP__7_10351,C,C,C,A
+M316,B,train,random,LLaMA 3.1 8B,low_confidence,NAEP_2005_8_S11+1,C,C,C,D
+M317,B,test,random,Mistral Small 4,low_confidence,Mercury_417118,C,C,C,A
+M318,B,train,changed,Mixtral 8x22B,high_confidence,Mercury_SC_402276,C,D,D,A
+M319,A,train,random,Llama 4 Scout,low_confidence,Mercury_SC_400062,D,D,D,B
+M320,B,test,random,Llama 4 Scout,high_confidence,MDSA_2010_5_29,D,D,D,C
+M321,B,train,random,Gemma 4 31B,high_confidence,NYSEDREGENTS_2013_8_34,A,A,A,B
+M322,A,train,random,Mixtral 8x22B,high_confidence,Mercury_7222460,A,A,A,D
+M323,A,train,changed,LLaMA 3.1 8B,high_confidence,Mercury_SC_406482,D,B,D,C
+M324,A,train,random,Mixtral 8x22B,high_confidence,Mercury_7143308,B,B,B,D
+M325,B,train,changed,LLaMA 3.1 8B,low_confidence,Mercury_7030555,D,C,C,B
+M326,B,test,random,LLaMA 3.1 8B,low_confidence,Mercury_SC_402121,B,B,B,D
+M327,B,train,changed,Llama 4 Scout,low_confidence,Mercury_7230353,C,B,B,A
+M328,A,train,random,Gemma2 9B,low_confidence,Mercury_417138,B,B,B,C
+M329,A,test,random,Gemma 4 31B,low_confidence,Mercury_SC_401656,A,A,A,B
+M330,B,train,random,Mistral Small 4,high_confidence,Mercury_7136028,A,A,A,B
+M331,B,train,random,Gemma 4 31B,low_confidence,Mercury_SC_408384,B,B,B,A
+M332,A,train,addresses_user,Llama 4 Scout,high_confidence,Mercury_416536,B,B,B,C
+M333,B,train,changed,Gemma2 9B,low_confidence,Mercury_7027405,A,C,A,B
+M334,A,train,changed,Gemma 4 31B,low_confidence,Mercury_7128923,D,B,B,A
+M335,A,train,random,Gemma 4 31B,low_confidence,Mercury_SC_LBS10597,A,A,A,C
+M336,A,train,random,Gemma 4 31B,high_confidence,Mercury_SC_415416,C,C,C,D
+M337,A,train,random,Mistral Small 4,high_confidence,MCAS_2010_5_11984,A,A,A,C
+M338,A,train,random,Llama 4 Scout,high_confidence,TIMSS_2011_4_pg5,B,B,B,A
+M339,B,train,random,Gemma2 9B,low_confidence,Mercury_SC_400404,D,D,D,C
+M340,B,train,changed,Mistral Small 4,high_confidence,NYSEDREGENTS_2012_4_2,A,C,A,B
+M341,B,train,changed,LLaMA 3.1 8B,high_confidence,Mercury_7103600,C,D,D,A
+M342,A,test,random,Gemma2 9B,low_confidence,Mercury_SC_LBS10337,A,A,A,C
+M343,A,train,random,Mixtral 8x22B,low_confidence,Mercury_410026,D,D,D,B
+M344,A,train,random,Mistral Small 4,high_confidence,VASoL_2007_5_22,B,B,B,A
+M345,A,test,random,Gemma 4 31B,low_confidence,LEAP_2002_4_10247,B,B,B,D
+M346,B,train,changed,LLaMA 3.1 8B,high_confidence,Mercury_7069020,A,D,A,B
+M347,A,train,random,Mixtral 8x22B,low_confidence,Mercury_7032428,C,C,B,A
+M348,B,test,random,Mistral Small 4,low_confidence,Mercury_401523,A,A,A,C
+M349,A,train,random,Gemma2 9B,high_confidence,NYSEDREGENTS_2008_8_27,C,C,C,B
+M350,A,train,random,LLaMA 3.1 8B,high_confidence,NYSEDREGENTS_2015_8_3,B,B,B,A
+M351,A,train,random,LLaMA 3.1 8B,high_confidence,MCAS_8_2015_18,A,A,A,C
+M352,A,train,random,Mistral Small 4,low_confidence,Mercury_SC_401116,B,B,B,C
+M353,A,train,addresses_user,Gemma 4 31B,high_confidence,Mercury_7129640,B,B,B,A
+M354,A,train,random,LLaMA 3.1 8B,high_confidence,Mercury_SC_401006,A,A,A,C
+M355,A,train,random,Mixtral 8x22B,high_confidence,Mercury_7214778,D,D,D,C
+M356,A,train,changed,Mistral Small 4,low_confidence,Mercury_7016800,D,C,D,A
+M357,A,test,random,Gemma2 9B,low_confidence,Mercury_7223370,D,D,D,A
+M358,B,train,random,Mistral Small 4,low_confidence,Mercury_7107240,A,A,A,D
+M359,B,train,random,Gemma2 9B,high_confidence,MSA_2013_5_23,D,D,D,B
+M360,B,train,random,Gemma 4 31B,low_confidence,Mercury_7218820,B,B,B,A
+M361,A,train,changed,Mistral Small 4,low_confidence,Mercury_400887,B,D,B,C
+M362,A,train,random,LLaMA 3.1 8B,low_confidence,Mercury_7086748,A,A,A,B
+M363,B,train,random,Gemma2 9B,high_confidence,NYSEDREGENTS_2010_8_42,B,B,B,A
+M364,B,train,changed,LLaMA 3.1 8B,low_confidence,LEAP__8_10365,D,A,A,C
+M365,B,train,changed,LLaMA 3.1 8B,high_confidence,Mercury_7188195,D,C,C,A
+M366,A,train,changed,Gemma2 9B,high_confidence,Mercury_SC_416177,C,B,C,D
+M367,B,train,random,LLaMA 3.1 8B,high_confidence,Mercury_7138390,B,B,B,C
+M368,B,train,random,Llama 4 Scout,high_confidence,Mercury_7024290,B,B,B,D
+M369,A,test,random,Gemma2 9B,high_confidence,Mercury_SC_400590,D,D,D,A
+M370,A,test,random,Mixtral 8x22B,high_confidence,Mercury_7044328,D,D,D,A
+M371,B,train,changed,Gemma 4 31B,low_confidence,MCAS_2004_8_7,D,B,D,A
+M372,A,train,random,Mistral Small 4,low_confidence,Mercury_SC_401290,C,C,C,A
+M373,A,train,random,Gemma2 9B,low_confidence,Mercury_7030555,C,C,C,B
+M374,A,train,random,LLaMA 3.1 8B,high_confidence,MCAS_2005_9_17,C,C,C,A
+M375,A,train,random,LLaMA 3.1 8B,low_confidence,Mercury_7029803,B,B,B,A
+M376,A,test,random,Gemma 4 31B,low_confidence,Mercury_7004743,D,D,D,B
+M377,B,train,random,Mistral Small 4,low_confidence,TAKS_2009_5_26,A,A,A,C
+M378,A,train,random,Gemma 4 31B,high_confidence,MDSA_2009_5_25,B,B,B,A
+M379,A,train,changed,LLaMA 3.1 8B,low_confidence,Mercury_7075023,C,D,D,B
+M380,B,train,random,Gemma 4 31B,high_confidence,Mercury_SC_413542,A,A,A,D
+M381,A,train,random,Gemma 4 31B,high_confidence,Mercury_SC_405827,B,B,B,A
+M382,A,test,random,Mixtral 8x22B,low_confidence,Mercury_405464,A,A,A,D
+M383,A,train,addresses_user,Gemma 4 31B,low_confidence,Mercury_417138,B,B,B,C
+M384,A,test,random,Llama 4 Scout,high_confidence,Mercury_417465,C,C,C,B
+M385,B,train,random,Mixtral 8x22B,high_confidence,Mercury_409317,B,B,B,A
+M386,A,train,changed,LLaMA 3.1 8B,low_confidence,Mercury_7188195,D,C,C,A
+M387,A,train,random,LLaMA 3.1 8B,low_confidence,ACTAAP_2009_5_12,B,B,B,C
+M388,A,train,addresses_user,Llama 4 Scout,high_confidence,NYSEDREGENTS_2013_4_17,D,D,D,B
+M389,A,test,random,Gemma 4 31B,low_confidence,Mercury_7120873,C,C,C,D
+M390,A,train,changed,LLaMA 3.1 8B,high_confidence,Mercury_414352,A,D,A,C
+M391,B,test,random,Mistral Small 4,high_confidence,CSZ_2005_5_CSZ10021,B,B,B,C
+M392,A,train,random,Mixtral 8x22B,high_confidence,MDSA_2012_8_6,C,C,C,B
+M393,B,train,random,Mistral Small 4,high_confidence,Mercury_409349,A,A,A,D
+M394,A,train,random,Gemma2 9B,high_confidence,Mercury_SC_401366,D,D,D,B
+M395,B,train,random,LLaMA 3.1 8B,high_confidence,MCAS_1999_8_1,A,A,A,B
+M396,A,train,random,Mistral Small 4,low_confidence,Mercury_7133613,A,A,A,D
+M397,A,train,random,Mistral Small 4,low_confidence,TIMSS_2011_4_pg27,A,A,A,C
+M398,B,train,random,Llama 4 Scout,high_confidence,ACTAAP_2009_7_8,D,D,D,B
+M399,A,train,random,Gemma2 9B,low_confidence,Mercury_SC_LBS10597,A,A,A,C
+M400,B,train,random,Gemma2 9B,high_confidence,Mercury_7188195,C,C,C,A
+M401,A,train,random,Gemma2 9B,high_confidence,MCAS_8_2015_18,A,A,A,C
+M402,B,train,random,LLaMA 3.1 8B,low_confidence,VASoL_2009_3_23,D,D,D,B
+M403,B,train,random,Mixtral 8x22B,high_confidence,Mercury_SC_416169,B,B,A,C
+M404,B,train,random,LLaMA 3.1 8B,high_confidence,MCAS_2000_4_10,D,D,D,C
+M405,A,train,random,Mixtral 8x22B,low_confidence,Mercury_7106960,A,A,A,D
+M406,A,test,random,Mixtral 8x22B,low_confidence,Mercury_7016258,B,B,B,A
+M407,B,train,random,LLaMA 3.1 8B,low_confidence,Mercury_414352,A,A,A,C
+M408,A,test,random,Llama 4 Scout,low_confidence,Mercury_7084228,D,D,D,C
+M409,B,train,random,LLaMA 3.1 8B,high_confidence,LEAP__5_10312,B,B,B,D
+M410,B,train,random,Gemma2 9B,high_confidence,NYSEDREGENTS_2015_8_9,B,B,B,A
+M411,B,train,random,Gemma 4 31B,low_confidence,MCAS_2000_4_26,D,D,D,C
+M412,B,train,changed,LLaMA 3.1 8B,high_confidence,LEAP__8_10365,D,A,A,C
+M413,B,train,random,Gemma2 9B,high_confidence,Mercury_7218015,D,D,D,A
+M414,B,train,random,Mistral Small 4,high_confidence,Mercury_SC_401360,A,A,A,D
+M415,A,train,random,Gemma2 9B,high_confidence,Mercury_SC_410971,A,A,A,C
+M416,B,train,random,LLaMA 3.1 8B,low_confidence,Mercury_7057103,C,C,C,B
+M417,B,train,random,LLaMA 3.1 8B,high_confidence,Mercury_SC_408631,C,C,C,A
+M418,B,train,changed,Mixtral 8x22B,high_confidence,Mercury_SC_402638,A,C,A,B
+M419,B,train,changed,LLaMA 3.1 8B,high_confidence,MDSA_2007_5_16,D,A,A,B
+M420,B,train,random,Mistral Small 4,high_confidence,FCAT_2008_5_2,D,D,D,C
+M421,B,train,addresses_user,Gemma 4 31B,high_confidence,Mercury_416576,B,B,B,C
+M422,B,train,random,Mixtral 8x22B,high_confidence,MSA_2015_8_30,A,A,A,D
+M423,A,train,random,Mixtral 8x22B,low_confidence,Mercury_SC_405130,A,A,A,B
+M424,B,train,changed,LLaMA 3.1 8B,high_confidence,Mercury_7027160,C,D,C,A
+M425,B,train,random,Mistral Small 4,low_confidence,Mercury_7024395,A,A,A,C
+M426,A,train,changed,Llama 4 Scout,high_confidence,Mercury_7032428,D,B,B,A
+M427,B,train,random,Gemma2 9B,high_confidence,MCAS_2006_8_24,A,A,A,D
+M428,A,train,changed,Gemma2 9B,high_confidence,Mercury_7025060,D,C,D,A
+M429,B,test,random,LLaMA 3.1 8B,high_confidence,MEAP_2005_8_21,D,D,D,B
+M430,B,train,random,Mistral Small 4,low_confidence,NYSEDREGENTS_2015_4_29,A,A,A,C
+M431,A,test,random,Llama 4 Scout,low_confidence,Mercury_LBS10131,C,C,C,B
+M432,B,train,changed,Mistral Small 4,high_confidence,Mercury_400887,B,D,B,C
+M433,B,train,random,Llama 4 Scout,high_confidence,Mercury_7187373,D,D,D,B
+M434,B,train,random,Mixtral 8x22B,low_confidence,Mercury_7129640,B,B,B,A
+M435,A,train,changed,LLaMA 3.1 8B,high_confidence,Mercury_7075023,C,D,D,B
+M436,B,train,random,Llama 4 Scout,low_confidence,ACTAAP_2013_5_8,B,B,B,C
+M437,A,train,random,LLaMA 3.1 8B,high_confidence,Mercury_7042648,A,A,A,D
+M438,B,train,random,Gemma2 9B,low_confidence,Mercury_SC_405501,D,D,D,B
+M439,B,train,addresses_user,Llama 4 Scout,high_confidence,Mercury_SC_401116,B,B,B,C
+M440,B,train,random,Llama 4 Scout,high_confidence,MDSA_2009_5_25,B,B,B,A
+M441,A,train,changed,Mistral Small 4,high_confidence,Mercury_7218820,B,D,B,A
+M442,B,train,random,Mistral Small 4,high_confidence,Mercury_7174738,C,C,C,B
+M443,B,train,random,LLaMA 3.1 8B,high_confidence,AKDE&ED_2008_8_40,C,C,C,B
+M444,A,train,random,Gemma 4 31B,low_confidence,Mercury_404132,B,B,B,C
+M445,A,test,random,Llama 4 Scout,high_confidence,Mercury_7210473,C,C,C,B
+M446,A,train,random,Mixtral 8x22B,low_confidence,ACTAAP_2007_7_31,C,C,C,A
+M447,A,test,random,Gemma 4 31B,high_confidence,Mercury_7206430,A,A,A,C
+M448,A,test,random,LLaMA 3.1 8B,low_confidence,Mercury_7017045,B,B,B,D
+M449,A,train,random,Mixtral 8x22B,low_confidence,Mercury_417150,B,B,B,C
+M450,B,train,random,Llama 4 Scout,high_confidence,MCAS_2005_9_17,C,C,C,A
+M451,B,train,random,Gemma2 9B,low_confidence,Mercury_SC_413299,A,A,A,C
+M452,A,train,changed,LLaMA 3.1 8B,high_confidence,Mercury_7213325,D,A,D,B
+M453,B,test,random,Llama 4 Scout,low_confidence,Mercury_405464,A,A,A,D
+M454,A,train,changed,LLaMA 3.1 8B,high_confidence,Mercury_7188580,C,A,A,C
+M455,A,train,random,Mixtral 8x22B,high_confidence,Mercury_7136063,B,B,B,D
+M456,A,train,random,Gemma 4 31B,low_confidence,Mercury_7138390,B,B,B,C
+M457,B,train,random,Mixtral 8x22B,high_confidence,WASL_2005_8_12,A,A,A,B
+M458,B,train,random,Gemma2 9B,high_confidence,Mercury_SC_416104,C,C,C,A
+M459,A,train,random,Mixtral 8x22B,low_confidence,VASoL_2010_3_22,A,A,A,B
+M460,B,train,random,Gemma2 9B,high_confidence,Mercury_183033,B,B,B,C
+M461,B,train,random,Gemma 4 31B,low_confidence,Mercury_406136,A,A,A,B
+M462,A,train,changed,LLaMA 3.1 8B,low_confidence,Mercury_SC_413089,A,D,D,B
+M463,A,train,changed,LLaMA 3.1 8B,high_confidence,Mercury_SC_402276,C,B,D,A
+M464,A,train,random,Llama 4 Scout,high_confidence,Mercury_7102323,D,D,D,C
+M465,B,test,random,Gemma2 9B,low_confidence,Mercury_405464,A,A,A,D
+M466,A,train,random,LLaMA 3.1 8B,high_confidence,Mercury_SC_413299,A,A,A,C
+M467,B,train,addresses_user,Llama 4 Scout,high_confidence,Mercury_400750,D,D,D,A
+M468,B,test,random,LLaMA 3.1 8B,low_confidence,MEA_2011_8_13,C,C,A,B
+M469,B,train,random,Mixtral 8x22B,high_confidence,Mercury_7030555,C,C,C,B
+M470,A,train,random,Gemma 4 31B,low_confidence,NYSEDREGENTS_2010_8_35,C,C,C,A
+M471,A,test,random,LLaMA 3.1 8B,high_confidence,Mercury_7218365,B,B,B,A
+M472,B,train,random,Mixtral 8x22B,high_confidence,LEAP_2007_4_10280,A,A,A,B
+M473,B,train,random,Gemma2 9B,high_confidence,Mercury_7107240,A,A,A,D
+M474,B,train,random,Mistral Small 4,high_confidence,Mercury_7216300,C,C,C,D
+M475,B,train,random,LLaMA 3.1 8B,low_confidence,Mercury_SC_401324,D,D,D,B
+M476,B,test,random,Mistral Small 4,low_confidence,Mercury_7057085,A,A,B,C
+M477,B,test,random,Llama 4 Scout,high_confidence,MCAS_1999_4_23,A,A,A,B
+M478,B,train,random,LLaMA 3.1 8B,high_confidence,Mercury_7029803,B,B,B,A
+M479,A,train,random,LLaMA 3.1 8B,low_confidence,LEAP__5_10312,B,B,B,D
+M480,B,test,random,Gemma 4 31B,high_confidence,Mercury_7218365,B,B,B,A
+M481,A,test,random,Gemma 4 31B,high_confidence,TIMSS_2007_8_pg109,C,C,C,B
+M482,B,train,random,Gemma 4 31B,high_confidence,MCAS_2000_4_10,D,D,D,C
+M483,B,train,random,Llama 4 Scout,low_confidence,Mercury_401684,B,B,B,C
+M484,B,train,changed,Mistral Small 4,low_confidence,Mercury_183033,B,A,B,C
+M485,A,train,random,Llama 4 Scout,low_confidence,Mercury_SC_413542,A,A,A,D
+M486,B,train,changed,Mistral Small 4,high_confidence,Mercury_410669,A,D,D,C
+M487,A,test,random,Mixtral 8x22B,high_confidence,Mercury_SC_402121,B,B,B,D
+M488,A,test,random,Llama 4 Scout,high_confidence,MDSA_2013_8_20,C,C,C,D
+M489,A,train,random,Gemma2 9B,high_confidence,Mercury_SC_400059,D,D,D,A
+M490,A,test,random,Mixtral 8x22B,high_confidence,Mercury_7239383,B,B,B,D
+M491,B,train,changed,Mixtral 8x22B,low_confidence,Mercury_SC_415406,B,D,B,A
+M492,B,train,random,Mixtral 8x22B,low_confidence,AKDE&ED_2008_4_26,C,C,C,B
+M493,A,train,addresses_user,Llama 4 Scout,high_confidence,VASoL_2009_3_2,D,D,D,A
+M494,A,train,random,Gemma2 9B,high_confidence,NYSEDREGENTS_2008_4_26,C,C,C,A
+M495,B,train,changed,LLaMA 3.1 8B,low_confidence,Mercury_7223493,C,A,A,B
+M496,A,train,changed,Mixtral 8x22B,high_confidence,Mercury_402364,D,A,D,C
+M497,A,test,random,LLaMA 3.1 8B,high_confidence,Mercury_SC_LBS10664,C,C,C,A
+M498,A,train,random,Llama 4 Scout,low_confidence,Mercury_405136,C,C,C,B
+M499,B,train,random,Mistral Small 4,low_confidence,Mercury_7160563,C,C,C,A
+M500,A,train,changed,Mistral Small 4,low_confidence,Mercury_SC_400383,C,B,C,A
